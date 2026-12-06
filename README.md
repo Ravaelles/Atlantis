@@ -1,3 +1,9 @@
+> [!WARNING]
+> This project is NO LONGER MAINTAINED and has been replaced by a follow-up approach, based on PurpleWave's code:
+> https://github.com/Ravaelles/EridanWave.
+
+___
+
 # Atlantis
 ...is an extensive Java framework based on [JBWAPI 2.1.0](https://github.com/JavaBWAPI/JBWAPI)
 
